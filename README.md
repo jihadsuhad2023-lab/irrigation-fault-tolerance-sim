@@ -21,3 +21,4 @@ Development seeds 0-29; held-out test seeds 1000-1099 (years 2024-2025); code fr
 - Release v1.1 (revision package for IJIES Paper ID 20268218), archived on Zenodo: https://doi.org/10.5281/zenodo.25049932
 - Earlier release v1.0.1: https://doi.org/10.5281/zenodo.24420786
 - Licence: see the LICENSE file
+  Archived release v1.1: https://doi.org/10.5281/zenodo.25049932
