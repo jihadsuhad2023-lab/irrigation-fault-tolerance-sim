@@ -1,0 +1,20 @@
+### MI baseline (Chowdhury-style, simplified): paired difference rel - mi (negative water/drain/below = rel lower), 95% CI over weather-window clusters
+bucket none               water +0.10 [-1.27,+1.44] | drain +0.01 [+0.00,+0.03] | below_h -13.49 [-16.95,-10.23]*
+bucket stuck_low          water +0.86 [-0.57,+2.27] | drain +0.02 [+0.00,+0.05]* | below_h -17.25 [-21.91,-13.16]*
+bucket stuck_high         water +0.30 [-1.13,+1.77] | drain +0.00 [-0.01,+0.02] | below_h -17.01 [-21.42,-13.14]*
+bucket frozen             water +0.68 [-0.86,+2.41] | drain -0.01 [-0.05,+0.01] | below_h -24.57 [-30.49,-18.93]*
+bucket drift              water +0.43 [-0.85,+1.57] | drain -0.31 [-0.78,-0.03]* | below_h -14.26 [-17.83,-10.90]*
+bucket double_stuck_low   water +12.05 [+8.72,+15.45]* | drain +9.05 [+6.91,+11.16]* | below_h +2.60 [-8.38,+14.92]
+bucket shared-0.04        water +1270.08 [+1264.28,+1276.26]* | drain +1264.31 [+1259.07,+1269.96]* | below_h -19.56 [-29.81,-10.25]*
+bucket shared+0.04        water -30.12 [-33.59,-26.60]* | drain -8.40 [-10.49,-6.52]* | below_h +306.06 [+293.07,+317.79]*
+bucket commissioning      water +1263.88 [+1246.06,+1277.61]* | drain +1261.40 [+1244.12,+1275.26]* | below_h -3.80 [-7.53,-0.78]*
+two    none               water -0.52 [-1.28,+0.18] | drain +0.00 [+0.00,+0.00] | below_h -9.87 [-13.29,-6.37]* | rel_y -0.00 [-0.00,-0.00]*
+two    stuck_low          water +0.55 [-0.30,+1.48] | drain +0.00 [+0.00,+0.00] | below_h -12.48 [-16.20,-8.91]* | rel_y +0.00 [+0.00,+0.01]*
+two    stuck_high         water -0.48 [-1.21,+0.32] | drain +0.00 [+0.00,+0.00] | below_h -11.45 [-15.59,-7.40]* | rel_y -0.00 [-0.00,-0.00]*
+two    frozen             water -1.35 [-6.44,+2.65] | drain -1.58 [-3.77,+0.00] | below_h -25.87 [-37.72,-16.27]* | rel_y -0.00 [-0.01,+0.01]
+two    drift              water -23.31 [-32.00,-15.28]* | drain -4.86 [-7.62,-2.47]* | below_h -4.18 [-10.32,+3.52] | rel_y -0.05 [-0.07,-0.03]*
+two    double_stuck_low   water +65.73 [+60.17,+70.90]* | drain +6.75 [+4.86,+8.68]* | below_h -18.60 [-24.87,-12.84]* | rel_y +0.16 [+0.15,+0.18]*
+two    shared-0.04        water +373.23 [+278.04,+463.30]* | drain +376.43 [+282.27,+464.28]* | below_h -1.37 [-2.16,-0.74]* | rel_y -0.01 [-0.02,-0.01]*
+two    shared+0.04        water -107.97 [-111.10,-104.75]* | drain -6.81 [-8.63,-4.99]* | below_h +332.25 [+329.38,+335.10]* | rel_y -0.34 [-0.34,-0.33]*
+two    commissioning      water +1272.90 [+1266.33,+1279.29]* | drain +1272.39 [+1265.38,+1278.93]* | below_h +0.00 [+0.00,+0.00] | rel_y +0.00 [+0.00,+0.00]
+* = interval excludes zero

@@ -1,0 +1,8 @@
+{
+ "weather_md5": "94cc58a0b5bd232e86ef0a2c3579fe5f",
+ "notebook_file_sha256": "1b4f7fc78d39b1b934165b95e0e7db023a06551232bc6777e3239001ea80d73d",
+ "code_cells_sha256": "9fc55a2f5d2cc1725f3d7dccc61999233871db28cd775e33ef3f5edf0d1eaf24",
+ "note": "Method: SHA-256 of all code-cell sources joined with a newline. The value 'cd557bdc216717f938a1f57d22a5c21a55dd6a9318969d0a831ab1645015ea52' quoted in the original submission could not be reproduced from the deposited notebook by any tested method (file, code cells, cells 1-5, with/without export variant). Replacement evidence: verify_freeze.py shows that the executed test-run notebook (code/irrigation_fault_tolerance_sim_v9_TEST_RUN.ipynb, run mode 'test', seeds 1000-1099, weather MD5 recorded in its outputs) has code cells identical to the deposited notebook except the two switch lines (RUN_MODE, FINAL_TEST_CONFIRMED).",
+ "algorithm_hash_cells_1_to_9_joined_by_newline": "969fcf4e41200a6ff55446bf842d826713fd7367567b954c67ec2778c233307c",
+ "config_hash_cell0_without_the_two_switch_lines": "428c20d7e902549de66008161403ab83d6333aa04a7a8b87242b317f2ca87e79"
+}
