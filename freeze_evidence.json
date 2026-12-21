@@ -1,0 +1,18 @@
+{
+ "irrigation_fault_tolerance_sim_v9.ipynb": {
+  "algorithm_hash": "969fcf4e41200a6ff55446bf842d826713fd7367567b954c67ec2778c233307c",
+  "config_hash": "428c20d7e902549de66008161403ab83d6333aa04a7a8b87242b317f2ca87e79",
+  "switches": {
+   "RUN_MODE": "\"dev\"",
+   "FINAL_TEST_CONFIRMED": "False"
+  }
+ },
+ "irrigation_fault_tolerance_sim_v9_TEST_RUN.ipynb": {
+  "algorithm_hash": "969fcf4e41200a6ff55446bf842d826713fd7367567b954c67ec2778c233307c",
+  "config_hash": "428c20d7e902549de66008161403ab83d6333aa04a7a8b87242b317f2ca87e79",
+  "switches": {
+   "RUN_MODE": "\"test\"",
+   "FINAL_TEST_CONFIRMED": "True"
+  }
+ }
+}

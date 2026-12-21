@@ -1,0 +1,7 @@
+{"database":"OpenAlex","note":"first page of best-match ranking (up to 200 records) per query; records screened at title/abstract level; unique records after de-duplication: 786",
+ "queries":[
+ {"id":"Q1","oql":"get works since 2015-01-01 with (irrigation soil moisture sensor AND (anomaly OR drift OR failure OR fault)) in the title or abstract","hits":243,"retrieved":200},
+ {"id":"Q2","oql":"get works since 2015-01-01 with (irrigation soil moisture sensor fault) in the title, abstract, or full text","hits":4253,"retrieved":200,"second_page_added":33},
+ {"id":"Q3","oql":"get works since 2015-01-01 with (irrigation soil moisture AND (consensus OR fusion OR redundancy OR redundant OR reliability OR voting)) in the title or abstract","hits":851,"retrieved":200},
+ {"id":"Q4","oql":"get works since 2015-01-01 with (irrigation soil moisture sensor AND (FAO-56 OR evapotranspiration OR water balance)) in the title or abstract","hits":710,"retrieved":200},
+ {"id":"Q5","oql":"get works since 2018-01-01 with ((stemmed \"in-situ calibration\" OR stemmed \"self-calibrating\" OR stemmed \"self-calibration\" OR drift OR recalibration) AND (stemmed \"soil moisture\" OR stemmed \"soil water\") AND (irrigate OR irrigation) AND (probe OR sensor)) in the title or abstract","hits":57,"retrieved":57,"new_after_dedup":14}]}

@@ -1,5 +1,5 @@
 import nbformat, io, contextlib, numpy as np, os
-NB = "/mnt/user-data/outputs/irrigation_fault_tolerance_sim_v9.ipynb"
+NB = os.path.join(os.path.dirname(os.path.abspath(__file__)), "irrigation_fault_tolerance_sim_v9.ipynb")
 def load(mode="test", noise_sd=0.006, bias_sd=0.008, init_th=0.28, eta_feedback=False, soil=None, et_err_sd=None, noise_scaled=False):
     nb = nbformat.read(NB, as_version=4)
     src = [c.source for c in nb.cells if c.cell_type == "code"]

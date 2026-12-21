@@ -1,5 +1,7 @@
+import os as _os
+_H=_os.path.dirname(_os.path.abspath(__file__)); _R=_os.path.join(_H,'..','revision'); _C=_os.path.join(_H,'..','code')
 import sys, json, os, time, numpy as np
-sys.path.insert(0, "/home/claude/an")
+sys.path.insert(0, _C)
 import harness
 name = sys.argv[1]; cfg = json.loads(sys.argv[2])
 ns = harness.load(cfg.get("mode", "dev"), **cfg.get("load", {}))

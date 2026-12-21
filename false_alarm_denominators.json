@@ -1,0 +1,20 @@
+{
+ "noise_0.006": {
+  "runs_with_alarm": "0/20",
+  "flagged_probe_cycles": 0,
+  "denominator_probe_cycles": 86400,
+  "window": "cycles after onset (20 seeds x 1440 post-onset cycles x 3 probes)"
+ },
+ "noise_0.012": {
+  "runs_with_alarm": "10/20",
+  "flagged_probe_cycles": 12833,
+  "denominator_probe_cycles": 86400,
+  "rate": 0.1485,
+  "pre_onset_extra_flagged_cycles": 1319,
+  "note": "probe-cycle rate, not share of runs"
+ },
+ "single_and_double_fault_tests": {
+  "fault_free_runs": 100,
+  "alarms": 0
+ }
+}

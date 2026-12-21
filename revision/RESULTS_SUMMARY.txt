@@ -1,0 +1,257 @@
+
+### E1 bucket (100 seeds 7000-7099): water mm | drain mm | P(drain>5mm) | h below TL | unmet mm | rel yield
+none             median_prot   136.9   0.06 0.00     8.7    nan nan
+none             vote_prot     136.9   0.06 0.00     8.7    nan nan
+none             rel           136.4   0.01 0.00    10.6    nan nan
+none             s3a           136.6   4.55 0.26   112.0    nan nan
+none             s3f           139.2   3.71 0.23   204.8    nan nan
+none             s3m           138.4   5.29 0.30    96.0    nan nan
+stuck_low        median_prot   147.6   8.21 0.08     1.2    nan nan
+stuck_low        vote_prot     147.6   8.21 0.08     1.2    nan nan
+stuck_low        rel           136.7   0.03 0.00     7.9    nan nan
+stuck_low        s3a           136.6   4.55 0.26   112.0    nan nan
+stuck_low        s3f           139.2   3.71 0.23   204.8    nan nan
+stuck_low        s3m           138.4   5.29 0.30    96.0    nan nan
+stuck_high       median_prot   134.0   0.06 0.00    53.3    nan nan
+stuck_high       vote_prot     134.0   0.06 0.00    53.3    nan nan
+stuck_high       rel           136.2   0.01 0.00     8.2    nan nan
+stuck_high       s3a           136.6   4.55 0.26   112.0    nan nan
+stuck_high       s3f           139.2   3.71 0.23   204.8    nan nan
+stuck_high       s3m           138.4   5.29 0.30    96.0    nan nan
+frozen           median_prot   135.8   0.16 0.00    28.4    nan nan
+frozen           vote_prot     135.8   0.16 0.00    28.4    nan nan
+frozen           rel           136.0   0.01 0.00     8.3    nan nan
+frozen           s3a           136.6   4.55 0.26   112.0    nan nan
+frozen           s3f           139.2   3.71 0.23   204.8    nan nan
+frozen           s3m           138.4   5.29 0.30    96.0    nan nan
+disconnect       median_prot   137.4   0.67 0.02    13.5    nan nan
+disconnect       vote_prot     139.2   2.50 0.04    23.7    nan nan
+disconnect       rel           136.2   0.01 0.00     8.1    nan nan
+disconnect       s3a           136.6   4.55 0.26   112.0    nan nan
+disconnect       s3f           139.2   3.71 0.23   204.8    nan nan
+disconnect       s3m           138.4   5.29 0.30    96.0    nan nan
+drift            median_prot   145.5   6.18 0.07     1.8    nan nan
+drift            vote_prot     145.5   6.18 0.07     1.8    nan nan
+drift            rel           136.7   0.01 0.00     8.0    nan nan
+drift            s3a           136.6   4.55 0.26   112.0    nan nan
+drift            s3f           139.2   3.71 0.23   204.8    nan nan
+drift            s3m           138.4   5.29 0.30    96.0    nan nan
+double_stuck_low median_prot   148.1   9.01 0.50    31.7    nan nan
+double_stuck_low vote_prot     148.1   9.01 0.50    31.7    nan nan
+double_stuck_low rel           148.3   9.05 0.50    27.7    nan nan
+double_stuck_low s3a           136.6   4.55 0.26   112.0    nan nan
+double_stuck_low s3f           139.2   3.71 0.23   204.8    nan nan
+double_stuck_low s3m           138.4   5.29 0.30    96.0    nan nan
+
+### E1 paired differences rel - median_prot (bucket), cluster bootstrap 95% over weather windows
+none             water       -0.47 [   -1.31,    0.37] not excluded
+none             drain       -0.05 [   -0.14,    0.00] not excluded
+none             below_h      1.88 [    0.51,    3.50] SUPPORTED
+stuck_low        water      -10.89 [  -20.49,   -3.46] SUPPORTED
+stuck_low        drain       -8.18 [  -17.68,   -1.24] SUPPORTED
+stuck_low        below_h      6.75 [    3.75,   10.51] SUPPORTED
+stuck_high       water        2.16 [    1.24,    3.08] SUPPORTED
+stuck_high       drain       -0.06 [   -0.16,    0.00] not excluded
+stuck_high       below_h    -45.15 [  -58.33,  -31.89] SUPPORTED
+frozen           water        0.21 [   -0.86,    1.23] not excluded
+frozen           drain       -0.15 [   -0.30,   -0.03] SUPPORTED
+frozen           below_h    -20.07 [  -26.84,  -14.37] SUPPORTED
+disconnect       water       -1.27 [   -2.54,   -0.18] SUPPORTED
+disconnect       drain       -0.66 [   -1.75,    0.00] not excluded
+disconnect       below_h     -5.46 [  -10.30,   -1.18] SUPPORTED
+drift            water       -8.88 [  -16.79,   -3.17] SUPPORTED
+drift            drain       -6.17 [  -13.71,   -0.71] SUPPORTED
+drift            below_h      6.21 [    3.53,    9.57] SUPPORTED
+double_stuck_low water        0.22 [   -0.68,    1.13] not excluded
+double_stuck_low drain        0.04 [   -0.24,    0.33] not excluded
+double_stuck_low below_h     -4.01 [   -8.95,    0.53] not excluded
+
+### E2 closure T_safe=6h (bucket): water | drain | gt5 | below | unmet | closed_h ; vs no closure
+none             rel           136.4   0.01 0.00    10.6    nan closed    0.0 h | no-closure: water  136.4 below   10.6 unmet    nan
+none             median_prot   136.9   0.06 0.00     8.7    nan closed    0.0 h | no-closure: water  136.9 below    8.7 unmet    nan
+stuck_low        rel           136.7   0.03 0.00     7.9    nan closed    0.0 h | no-closure: water  136.7 below    7.9 unmet    nan
+stuck_low        median_prot   147.6   8.21 0.08     1.2    nan closed    0.0 h | no-closure: water  147.6 below    1.2 unmet    nan
+stuck_high       rel           136.2   0.01 0.00     8.2    nan closed    0.0 h | no-closure: water  136.2 below    8.2 unmet    nan
+stuck_high       median_prot   134.0   0.06 0.00    53.3    nan closed    0.0 h | no-closure: water  134.0 below   53.3 unmet    nan
+frozen           rel           136.0   0.01 0.00     8.3    nan closed    0.0 h | no-closure: water  136.0 below    8.3 unmet    nan
+frozen           median_prot   135.8   0.16 0.00    28.4    nan closed    0.0 h | no-closure: water  135.8 below   28.4 unmet    nan
+disconnect       rel           136.2   0.01 0.00     8.1    nan closed    0.0 h | no-closure: water  136.2 below    8.1 unmet    nan
+disconnect       median_prot   137.4   0.67 0.02    13.5    nan closed    0.0 h | no-closure: water  137.4 below   13.5 unmet    nan
+drift            rel           136.7   0.01 0.00     8.0    nan closed    0.0 h | no-closure: water  136.7 below    8.0 unmet    nan
+drift            median_prot   145.5   6.18 0.07     1.8    nan closed    0.0 h | no-closure: water  145.5 below    1.8 unmet    nan
+double_stuck_low rel             0.1   0.00 0.00   340.2    nan closed  354.2 h | no-closure: water  148.3 below   27.7 unmet    nan
+double_stuck_low median_prot   706.8 560.06 1.00   179.7    nan closed  177.6 h | no-closure: water  148.1 below   31.7 unmet    nan
+
+### E1 two (100 seeds 7000-7099): water mm | drain mm | P(drain>5mm) | h below TL | unmet mm | rel yield
+none             median_prot    67.5   0.00 0.00    14.9   29.0 0.793
+none             vote_prot      67.5   0.00 0.00    14.9   29.0 0.793
+none             rel            67.0   0.00 0.00    17.3   29.6 0.789
+none             s3a           136.6  18.82 0.80     0.0    0.0 1.000
+none             s3f           139.2  16.42 0.76     1.7    0.0 1.000
+none             s3m            67.9   0.00 0.00    45.1   24.9 0.827
+stuck_low        median_prot    74.0   0.00 0.00     2.2   25.1 0.821
+stuck_low        vote_prot      74.0   0.00 0.00     2.2   25.1 0.821
+stuck_low        rel            68.3   0.00 0.00    13.3   28.3 0.799
+stuck_low        s3a           136.6  18.82 0.80     0.0    0.0 1.000
+stuck_low        s3f           139.2  16.42 0.76     1.7    0.0 1.000
+stuck_low        s3m            67.9   0.00 0.00    45.1   24.9 0.827
+stuck_high       median_prot    63.1   0.00 0.00    63.5   31.9 0.772
+stuck_high       vote_prot      63.1   0.00 0.00    63.5   31.9 0.772
+stuck_high       rel            67.2   0.00 0.00    14.3   29.3 0.792
+stuck_high       s3a           136.6  18.82 0.80     0.0    0.0 1.000
+stuck_high       s3f           139.2  16.42 0.76     1.7    0.0 1.000
+stuck_high       s3m            67.9   0.00 0.00    45.1   24.9 0.827
+frozen           median_prot    65.7   0.00 0.00    42.6   30.2 0.785
+frozen           vote_prot      65.7   0.00 0.00    42.6   30.2 0.785
+frozen           rel            67.3   0.00 0.00    14.1   29.3 0.792
+frozen           s3a           136.6  18.82 0.80     0.0    0.0 1.000
+frozen           s3f           139.2  16.42 0.76     1.7    0.0 1.000
+frozen           s3m            67.9   0.00 0.00    45.1   24.9 0.827
+disconnect       median_prot    67.4   0.00 0.00    19.4   29.1 0.793
+disconnect       vote_prot      67.8   0.00 0.00    29.8   28.9 0.794
+disconnect       rel            67.3   0.00 0.00    14.1   29.3 0.792
+disconnect       s3a           136.6  18.82 0.80     0.0    0.0 1.000
+disconnect       s3f           139.2  16.42 0.76     1.7    0.0 1.000
+disconnect       s3m            67.9   0.00 0.00    45.1   24.9 0.827
+drift            median_prot    73.7   0.00 0.00     3.1   25.4 0.820
+drift            vote_prot      73.7   0.00 0.00     3.1   25.4 0.820
+drift            rel            67.4   0.00 0.00    13.6   29.2 0.792
+drift            s3a           136.6  18.82 0.80     0.0    0.0 1.000
+drift            s3f           139.2  16.42 0.76     1.7    0.0 1.000
+drift            s3m            67.9   0.00 0.00    45.1   24.9 0.827
+double_stuck_low median_prot   148.0   7.03 0.41     2.5    0.5 0.997
+double_stuck_low vote_prot     148.0   7.03 0.41     2.5    0.5 0.997
+double_stuck_low rel           148.4   7.01 0.45     2.3    0.4 0.997
+double_stuck_low s3a           136.6  18.82 0.80     0.0    0.0 1.000
+double_stuck_low s3f           139.2  16.42 0.76     1.7    0.0 1.000
+double_stuck_low s3m            67.9   0.00 0.00    45.1   24.9 0.827
+
+### E1 paired differences rel - median_prot (two), cluster bootstrap 95% over weather windows
+none             water       -0.59 [   -1.20,    0.01] not excluded
+none             drain        0.00 [    0.00,    0.00] not excluded
+none             below_h      2.44 [   -2.15,    6.84] not excluded
+none             unmet        0.56 [    0.30,    0.85] SUPPORTED
+stuck_low        water       -5.75 [   -6.73,   -4.72] SUPPORTED
+stuck_low        drain        0.00 [    0.00,    0.00] not excluded
+stuck_low        below_h     11.10 [    5.34,   17.89] SUPPORTED
+stuck_low        unmet        3.21 [    2.47,    3.94] SUPPORTED
+stuck_high       water        4.17 [    3.19,    5.22] SUPPORTED
+stuck_high       drain        0.00 [    0.00,    0.00] not excluded
+stuck_high       below_h    -49.23 [  -63.80,  -35.30] SUPPORTED
+stuck_high       unmet       -2.67 [   -3.22,   -2.06] SUPPORTED
+frozen           water        1.57 [    0.66,    2.49] SUPPORTED
+frozen           drain        0.00 [    0.00,    0.00] not excluded
+frozen           below_h    -28.52 [  -39.03,  -18.80] SUPPORTED
+frozen           unmet       -0.93 [   -1.35,   -0.52] SUPPORTED
+disconnect       water       -0.04 [   -0.91,    0.83] not excluded
+disconnect       drain        0.00 [    0.00,    0.00] not excluded
+disconnect       below_h     -5.32 [  -12.20,    1.10] not excluded
+disconnect       unmet        0.12 [   -0.34,    0.56] not excluded
+drift            water       -6.23 [   -7.19,   -5.29] SUPPORTED
+drift            drain        0.00 [    0.00,    0.00] not excluded
+drift            below_h     10.48 [    5.05,   16.97] SUPPORTED
+drift            unmet        3.89 [    3.33,    4.47] SUPPORTED
+double_stuck_low water        0.49 [   -0.42,    1.57] not excluded
+double_stuck_low drain       -0.02 [   -0.38,    0.35] not excluded
+double_stuck_low below_h     -0.19 [   -1.24,    0.86] not excluded
+double_stuck_low unmet       -0.07 [   -0.26,    0.07] not excluded
+
+### E2 closure T_safe=6h (two): water | drain | gt5 | below | unmet | closed_h ; vs no closure
+none             rel            67.0   0.00 0.00    17.3   29.6 closed    0.0 h | no-closure: water   67.0 below   17.3 unmet   29.6
+none             median_prot    67.5   0.00 0.00    14.9   29.0 closed    0.0 h | no-closure: water   67.5 below   14.9 unmet   29.0
+stuck_low        rel            68.3   0.00 0.00    13.3   28.3 closed    0.0 h | no-closure: water   68.3 below   13.3 unmet   28.3
+stuck_low        median_prot    74.0   0.00 0.00     2.2   25.1 closed    0.0 h | no-closure: water   74.0 below    2.2 unmet   25.1
+stuck_high       rel            67.2   0.00 0.00    14.3   29.3 closed    0.0 h | no-closure: water   67.2 below   14.3 unmet   29.3
+stuck_high       median_prot    63.1   0.00 0.00    63.5   31.9 closed    0.0 h | no-closure: water   63.1 below   63.5 unmet   31.9
+frozen           rel            67.3   0.00 0.00    14.1   29.3 closed    0.0 h | no-closure: water   67.3 below   14.1 unmet   29.3
+frozen           median_prot    65.7   0.00 0.00    42.6   30.2 closed    0.0 h | no-closure: water   65.7 below   42.6 unmet   30.2
+disconnect       rel            67.3   0.00 0.00    14.1   29.3 closed    0.0 h | no-closure: water   67.3 below   14.1 unmet   29.3
+disconnect       median_prot    67.4   0.00 0.00    19.4   29.1 closed    0.0 h | no-closure: water   67.4 below   19.4 unmet   29.1
+drift            rel            67.4   0.00 0.00    13.6   29.2 closed    0.0 h | no-closure: water   67.4 below   13.6 unmet   29.2
+drift            median_prot    73.7   0.00 0.00     3.1   25.4 closed    0.0 h | no-closure: water   73.7 below    3.1 unmet   25.4
+double_stuck_low rel             0.0   0.00 0.00   337.2   67.9 closed  354.2 h | no-closure: water  148.4 below    2.3 unmet    0.4
+double_stuck_low median_prot   705.5 583.01 1.00   162.6   25.9 closed  177.9 h | no-closure: water  148.0 below    2.5 unmet    0.5
+
+### E3 rain stress (two-layer)
+E3rain|two|none|median_prot          65.7   0.00 0.00    14.5   28.5 0.797
+E3rain|two|none|rel                  64.9   0.00 0.00    16.8   29.0 0.793
+E3rain|two|none|s3a                 136.6  21.06 0.82     0.0    0.0 1.000
+E3rain|two|none|s3m                  67.9   0.00 0.00    39.1   22.9 0.841
+E3rain|two|stuck_low|median_prot     72.0   0.00 0.00     2.2   24.6 0.825
+E3rain|two|stuck_low|rel             66.4   0.00 0.00    13.2   27.7 0.803
+E3rain|two|stuck_low|s3a            136.6  21.06 0.82     0.0    0.0 1.000
+E3rain|two|stuck_low|s3m             67.9   0.00 0.00    39.1   22.9 0.841
+
+### E4 (plant|condition|controller): first flag h (n detected/100) | pre-onset flagged cycles | recovery h | water | drain | below_h | unmet | degraded frac
+E4|two|bias+0.02|rel                    nan(  0)    0.0    nan(  0)   52.6  0.00  259.0   39.0 0.00
+E4|bucket|bias+0.02|rel                 nan(  0)    0.0    nan(  0)  126.7  0.00  276.4    nan 0.00
+E4|two|bias+0.02|rel_nocal             46.7( 16)   20.8    nan(  0)   52.5  0.00  252.6   38.8 0.00
+E4|bucket|bias+0.02|rel_nocal          28.8(  3)    0.4    nan(  0)  126.6  0.00  276.0    nan 0.00
+E4|two|bias+0.02|median_prot            nan(  0)    0.0    nan(  0)   53.4  0.00  243.2   38.3 0.00
+E4|bucket|bias+0.02|median_prot         nan(  0)    0.0    nan(  0)  126.8  0.00  276.1    nan 0.00
+E4|two|bias+0.02|s3a                    nan(  0)    0.0    nan(  0)  136.6 18.82    0.0    0.0 0.00
+E4|bucket|bias+0.02|s3a                 nan(  0)    0.0    nan(  0)  136.6  4.55  112.0    nan 0.00
+E4|two|bias+0.04|rel                    nan(  0)    0.0    nan(  0)   39.2  0.00  335.4   47.6 0.00
+E4|bucket|bias+0.04|rel                 nan(  0)    0.0    nan(  0)  116.7  0.00  339.2    nan 0.00
+E4|two|bias+0.04|rel_nocal             41.1( 14)   20.8    nan(  0)   39.2  0.00  333.5   47.4 0.00
+E4|bucket|bias+0.04|rel_nocal          28.8(  3)    0.4    nan(  0)  116.9  0.00  339.5    nan 0.00
+E4|two|bias+0.04|median_prot            nan(  0)    0.0    nan(  0)   39.7  0.00  332.8   46.9 0.00
+E4|bucket|bias+0.04|median_prot         nan(  0)    0.0    nan(  0)  116.5  0.00  339.0    nan 0.00
+E4|two|bias+0.04|s3a                    nan(  0)    0.0    nan(  0)  136.6 18.82    0.0    0.0 0.00
+E4|bucket|bias+0.04|s3a                 nan(  0)    0.0    nan(  0)  136.6  4.55  112.0    nan 0.00
+E4|two|bias-0.02|rel                    nan(  0)    0.0    nan(  0)   81.5  0.00    0.0   20.2 0.00
+E4|bucket|bias-0.02|rel                 nan(  0)    0.0    nan(  0)  506.3 361.61    0.0    nan 0.00
+E4|two|bias-0.02|rel_nocal             35.6( 21)   20.8    nan(  0)   82.3  0.28    0.0   20.0 0.00
+E4|bucket|bias-0.02|rel_nocal          28.8(  3)    0.4    nan(  0)  491.1 346.00    0.0    nan 0.00
+E4|two|bias-0.02|median_prot            nan(  0)    0.0    nan(  0)   83.1  0.33    0.0   19.5 0.00
+E4|bucket|bias-0.02|median_prot         nan(  0)    0.0    nan(  0)  412.5 267.41    0.0    nan 0.00
+E4|two|bias-0.02|s3a                    nan(  0)    0.0    nan(  0)  136.6 18.82    0.0    0.0 0.00
+E4|bucket|bias-0.02|s3a                 nan(  0)    0.0    nan(  0)  136.6  4.55  112.0    nan 0.00
+E4|two|bias-0.04|rel                    nan(  0)    0.0    nan(  0)  558.8 430.12    0.0    4.0 0.00
+E4|bucket|bias-0.04|rel                 nan(  0)    0.0    nan(  0) 1440.0 1293.43    0.0    nan 0.00
+E4|two|bias-0.04|rel_nocal             47.2( 22)   20.8    nan(  0)  608.4 479.53    0.0    3.9 0.00
+E4|bucket|bias-0.04|rel_nocal          28.8(  3)    0.4    nan(  0) 1440.0 1293.15    0.0    nan 0.00
+E4|two|bias-0.04|median_prot            nan(  0)    0.0    nan(  0)  533.1 404.56    0.0    4.0 0.00
+E4|bucket|bias-0.04|median_prot         nan(  0)    0.0    nan(  0) 1437.7 1291.02    0.0    nan 0.00
+E4|two|bias-0.04|s3a                    nan(  0)    0.0    nan(  0)  136.6 18.82    0.0    0.0 0.00
+E4|bucket|bias-0.04|s3a                 nan(  0)    0.0    nan(  0)  136.6  4.55  112.0    nan 0.00
+E4|two|cdrift+0.003|rel                 nan(  0)    0.0    nan(  0)   44.5  0.00  243.1   40.8 0.00
+E4|bucket|cdrift+0.003|rel              nan(  0)    0.0    nan(  0)  113.6  0.00  248.9    nan 0.00
+E4|two|cdrift+0.003|rel_nocal          35.1( 15)   20.8    nan(  0)   44.5  0.00  241.9   40.6 0.00
+E4|bucket|cdrift+0.003|rel_nocal       28.8(  3)    0.4    nan(  0)  114.3  0.00  250.6    nan 0.00
+E4|two|cdrift+0.003|median_prot         nan(  0)    0.0    nan(  0)   45.5  0.00  234.1   40.1 0.00
+E4|bucket|cdrift+0.003|median_prot      nan(  0)    0.0    nan(  0)  113.8  0.00  247.1    nan 0.00
+E4|two|cdrift+0.003|s3a                 nan(  0)    0.0    nan(  0)  136.6 18.82    0.0    0.0 0.00
+E4|bucket|cdrift+0.003|s3a              nan(  0)    0.0    nan(  0)  136.6  4.55  112.0    nan 0.00
+E4|two|cdrift-0.003|rel                 nan(  0)    0.0    nan(  0)  205.8 87.91    1.5   16.6 0.00
+E4|bucket|cdrift-0.003|rel              nan(  0)    0.0    nan(  0)  782.9 636.35    0.7    nan 0.00
+E4|two|cdrift-0.003|rel_nocal          78.1( 22)   20.8    nan(  0)  215.0 96.49    2.1   16.3 0.00
+E4|bucket|cdrift-0.003|rel_nocal       28.8(  3)    0.4    nan(  0)  776.9 630.06    0.8    nan 0.00
+E4|two|cdrift-0.003|median_prot         nan(  0)    0.0    nan(  0)  196.9 80.68    1.5   15.9 0.00
+E4|bucket|cdrift-0.003|median_prot      nan(  0)    0.0    nan(  0)  743.4 596.70    0.6    nan 0.00
+E4|two|cdrift-0.003|s3a                 nan(  0)    0.0    nan(  0)  136.6 18.82    0.0    0.0 0.00
+E4|bucket|cdrift-0.003|s3a              nan(  0)    0.0    nan(  0)  136.6  4.55  112.0    nan 0.00
+E4|two|dropout|rel                      9.9(100)   52.0    nan(  0)   67.0  0.00   16.8   29.5 0.00
+E4|bucket|dropout|rel                   9.9(100)   52.0    nan(  0)  136.9  0.00   10.5    nan 0.00
+E4|two|dropout|rel_nocal                9.1(100)   77.7    nan(  0)   67.6  0.00   17.4   29.2 0.01
+E4|bucket|dropout|rel_nocal             9.9(100)   55.4    nan(  0)  136.3  0.06   10.6    nan 0.01
+E4|two|dropout|median_prot              nan(  0)    0.0    nan(  0)   68.0  0.00   12.7   28.8 0.00
+E4|bucket|dropout|median_prot           nan(  0)    0.0    nan(  0)  136.7  0.06    8.6    nan 0.00
+E4|two|dropout|s3a                      nan(  0)    0.0    nan(  0)  136.6 18.82    0.0    0.0 0.00
+E4|bucket|dropout|s3a                   nan(  0)    0.0    nan(  0)  136.6  4.55  112.0    nan 0.00
+E4|two|comm_fault|rel                   0.0(100)  371.1    nan(  0) 1440.0 1323.26    0.0   -0.0 0.00
+E4|bucket|comm_fault|rel                0.0(100)  367.5    nan(  0) 1440.0 1302.85    0.0    nan 0.00
+E4|two|comm_fault|rel_nocal             0.0(100)  471.9    nan(  0)   67.4  0.00   15.3   27.3 0.00
+E4|bucket|comm_fault|rel_nocal          0.0(100)  472.0    nan(  0)  136.7  0.65   12.2    nan 0.00
+E4|two|comm_fault|median_prot           nan(  0)    0.0    nan(  0)   71.5  0.00    2.2   25.1 0.00
+E4|bucket|comm_fault|median_prot        nan(  0)    0.0    nan(  0)  144.2  8.06    1.2    nan 0.00
+E4|two|comm_fault|s3a                   nan(  0)    0.0    nan(  0)  136.6 18.82    0.0    0.0 0.00
+E4|bucket|comm_fault|s3a                nan(  0)    0.0    nan(  0)  136.6  4.55  112.0    nan 0.00
+E4|two|recovery|rel                     1.5(100)    0.0    nan(  0)   68.2  0.00   13.2   28.3 0.00
+E4|bucket|recovery|rel                  1.5(100)    0.0    nan(  0)  136.4  0.03    8.1    nan 0.00
+E4|two|recovery|rel_nocal               1.2(100)   20.8    nan(  0)   69.1  0.00   15.5   27.6 0.03
+E4|bucket|recovery|rel_nocal            1.3(100)    0.4    nan(  0)  137.0  0.65   11.7    nan 0.00
+E4|two|recovery|median_prot             nan(  0)    0.0    0.0(100)   68.8  0.00    9.4   27.9 0.00
+E4|bucket|recovery|median_prot          nan(  0)    0.0    0.0(100)  139.5  2.96    6.2    nan 0.00
+E4|two|recovery|s3a                     nan(  0)    0.0    0.0(100)  136.6 18.82    0.0    0.0 0.00
+E4|bucket|recovery|s3a                  nan(  0)    0.0    0.0(100)  136.6  4.55  112.0    nan 0.00

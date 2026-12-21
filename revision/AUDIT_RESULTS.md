@@ -1,0 +1,8 @@
+# Audit results (run 2026-12-08; frozen v9 code unchanged)
+1. Double fault (test seeds 1000-1099, proposed adaptive, final pattern 111 in 100/100):
+   healthy probe flagged first: mean 1.46 h (1.25-1.75) after onset; faulty probes flagged mean 5.00 h and 5.15 h (max 5.75); healthy flagged before both faulty in 100/100.
+   CORRECTION: Table 9 '4.4 h' = mean over runs of the EARLIER of the two faulty probes' first flags (the harness takes any(flag[i] for i in faulty)); measured 4.42 h. Per-probe delays 5.00 h and 5.15 h (mean 5.07 h) reproduce the reviewer's 4,059/200 cycles = 5.07 h exactly: every miss is initial delay. The healthy probe is flagged earlier (1.46 h), so 'first flag in the zone' is 1.46 h and 111 = detection of an incident without identification.
+   Water 148.75 mm, drainage 9.21 mm, stress 0.
+2. Doubled noise (dev seeds 6000-6019, fault-free, frozen detector, evaluation window = cycles after onset): sd .006 -> 0/20 runs, 0/86400 probe-cycles; sd .012 -> 10/20 runs with at least one flag, 12833/86400 flagged healthy probe-cycles = 14.85% (the Table 11 value; it is a probe-cycle rate, not a share of runs). Pre-onset cycles: 1319 further flagged cycles at sd .012 (not in Table 11).
+3. Min-width override (CORRECTED; first version of this item used ET0 instead of ETc=1.15*ET0 and wrongly gave 0%):
+   over 732 days ETc 5.85-11.65 mm/d; TL 0.2451-0.2799; TH 0.2850-0.2899; TH exceeds the cap FC-0.015=0.285 on 38 days (5.2%; 3.7% of dev days, 8.2% of test-year days); max TH 0.2899 (margin to FC 0.010 instead of 0.015); in the 100 test windows 43/100 runs contain at least one such day, mean share 6.9% of days. Matches the reviewer's 0.2802/0.2902 at ETc 11.7.

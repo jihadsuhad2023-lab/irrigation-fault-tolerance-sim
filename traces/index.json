@@ -1,0 +1,40 @@
+{
+ "double_fault_rel": {
+  "controller": "rel",
+  "scenario": "double_stuck_low",
+  "seeds": [
+   1000,
+   1019
+  ],
+  "shape_flags": "[seed, cycle, probe]"
+ },
+ "double_fault_median_prot": {
+  "controller": "median_prot",
+  "scenario": "double_stuck_low",
+  "seeds": [
+   1000,
+   1019
+  ],
+  "shape_flags": "[seed, cycle, probe]"
+ },
+ "noise_0.006_rel_nofault": {
+  "controller": "rel",
+  "scenario": "none",
+  "seeds": [
+   6000,
+   6019
+  ],
+  "shape_flags": "[seed, cycle, probe]",
+  "noise_sd": 0.006
+ },
+ "noise_0.012_rel_nofault": {
+  "controller": "rel",
+  "scenario": "none",
+  "seeds": [
+   6000,
+   6019
+  ],
+  "shape_flags": "[seed, cycle, probe]",
+  "noise_sd": 0.012
+ }
+}

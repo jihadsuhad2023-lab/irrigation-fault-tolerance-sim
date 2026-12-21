@@ -1,5 +1,7 @@
+import os as _os
+_H=_os.path.dirname(_os.path.abspath(__file__)); _R=_os.path.join(_H,'..','revision'); _C=_os.path.join(_H,'..','code')
 import sys, json, os, time, numpy as np
-sys.path.insert(0, "/home/claude/an")
+sys.path.insert(0, _C)
 import harness
 scen_list = sys.argv[1].split(","); ctrls = ["reliab", "reliab_adapt"]; seeds = range(1000, 1100)
 ns = harness.load("test"); ns["LOGFLAGS"] = True
